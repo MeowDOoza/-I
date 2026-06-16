@@ -1,0 +1,9 @@
+name: My First CI
+on: [push]
+
+jobs:
+  super-admin-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello
+        run: echo "Братуха, конвейер работает, логи пишутся!"
